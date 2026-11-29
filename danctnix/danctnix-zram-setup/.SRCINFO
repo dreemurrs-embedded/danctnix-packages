@@ -1,0 +1,16 @@
+pkgbase = danctnix-zram-setup
+	pkgdesc = Sets up zram as swap devices on boot - replaces zramswap
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://danctnix.org
+	arch = any
+	license = MIT
+	depends = zram-generator
+	conflicts = zramswap
+	replaces = zramswap
+	source = zram-generator-conf.d-danctnix.conf
+	source = sysctl.d-90-danctnix-zram.conf
+	b2sums = 95209972901e7f6b756b9f003a283841ef15a04714755d047078d0e06bc1f888d6b037c28ea9391f4cd714b8d0853cb09c95c3b1eb37ac57cf067c336c4e3aee
+	b2sums = dcb5bd122bc3d843e2e54a31c8e922d73c8894d1c78b075b2dd42ede14f3e46c7e405399d663b9c5f0d7a376db837ef883d047ff805795b64ddd2e354bee4b11
+
+pkgname = danctnix-zram-setup
