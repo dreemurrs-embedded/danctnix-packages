@@ -1,7 +1,7 @@
 # Maintainer: Danct12 <danct12@disroot.org>
 pkgname=danctnix-phosh-settings
 pkgver=0.6
-pkgrel=1
+pkgrel=2
 pkgdesc="Settings for Phosh UI"
 arch=(any)
 url="https://github.com/dreemurrs-embedded/Pine64-Arch"
@@ -24,4 +24,4 @@ package() {
 
 md5sums=('fe7dc2d103ce11388af9ed555578fbf7'
          '7580818750c3dad45819f0e3345169a7'
-         '7d2d71749dc211df6292b545e841e5d1')
+         '46cfcf61376cc8c409aa4b2b5527581b')

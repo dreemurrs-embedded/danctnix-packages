@@ -1,0 +1,16 @@
+pkgbase = danctnix-phosh-settings
+	pkgdesc = Settings for Phosh UI
+	pkgver = 0.6
+	pkgrel = 2
+	url = https://github.com/dreemurrs-embedded/Pine64-Arch
+	install = danctnix-phosh-settings.install
+	arch = any
+	license = MIT
+	source = pa-phosh.pa
+	source = phosh-wayland.sh
+	source = 11_danctnix.Phosh.gschema.override
+	md5sums = fe7dc2d103ce11388af9ed555578fbf7
+	md5sums = 7580818750c3dad45819f0e3345169a7
+	md5sums = 46cfcf61376cc8c409aa4b2b5527581b
+
+pkgname = danctnix-phosh-settings

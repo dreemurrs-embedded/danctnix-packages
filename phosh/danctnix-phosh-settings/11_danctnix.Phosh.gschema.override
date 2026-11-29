@@ -4,5 +4,10 @@ orientation-lock=true
 [org.gnome.software:Phosh]
 download-updates=false
 
-[sm.puri.phosh:Phosh]
+[mobi.phosh.shell:Phosh]
 enable-suspend=true
+favorites=['org.gnome.Calls.desktop', 'sm.puri.Chatty.desktop', 'firefox.desktop', 'org.gnome.Contacts.desktop']
+
+[org.gnome.desktop.background:Phosh]
+picture-uri='file:///usr/share/phosh/backgrounds/byzantium-abstract.xml'
+picture-uri-dark='file:///usr/share/phosh/backgrounds/byzantium-abstract.xml'
