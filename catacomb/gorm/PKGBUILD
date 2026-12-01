@@ -2,7 +2,7 @@
 
 pkgname=gorm
 pkgdesc="Mobile-optimized Linux WiFi settings"
-pkgver=1.2.2
+pkgver=1.3.0
 pkgrel=1
 arch=("x86_64" "aarch64")
 url="https://git.sr.ht/~undeadleech/gorm"
@@ -13,7 +13,7 @@ source=("git+$url#tag=v$pkgver?signed")
 validpgpkeys=(
     "4DAA67A9EA8B91FCC15B699C85CDAE3C164BA7B4"  # Christian Dürr <contact@christianduerr.com>
 )
-sha256sums=("342a9161616cf5fddaeae569bea260ac68af154e053895ee7b3d6a42cf589859")
+sha256sums=("b5661209cf72d9617c4b5fc4bb8746548960f7b3b933ef13b514fc4a0e31eda2")
 
 prepare() {
   cd "$pkgname"
