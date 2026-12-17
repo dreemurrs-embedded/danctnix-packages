@@ -1,6 +1,6 @@
 pkgbase = linux-megi
 	pkgver = 7.3
-	pkgrel = 1
+	pkgrel = 2
 	url = https://codeberg.org/megi/linux
 	arch = aarch64
 	license = GPL-2.0-only
@@ -23,7 +23,7 @@ pkgbase = linux-megi
 	source = ZEN-Add-sysctl-and-CONFIG-to-disallow-unprivileged-C.patch
 	source = Revert-arm64-allwinner-dts-a64-enable-K101-IM2BYL02.patch
 	md5sums = a5656b2aa0412f8342d133f82ccdbbdd
-	md5sums = c15c2294476d750eb0ae455fb458feec
+	md5sums = aec8798f2dd922bbeb3f2dedb3e44f1c
 	md5sums = 86d4a35722b5410e3b29fc92dae15d4b
 	md5sums = 8e6e5563e6037b9e79cc5ee59b3c14df
 	md5sums = 60978a5bafd0c71b17947806fffbbb55

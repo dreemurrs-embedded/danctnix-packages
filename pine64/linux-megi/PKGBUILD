@@ -6,7 +6,7 @@ buildarch=8
 pkgbase=linux-megi
 _desc="Megous Kernel"
 pkgver=7.3
-pkgrel=1
+pkgrel=2
 arch=('aarch64')
 url="https://codeberg.org/megi/linux"
 license=(GPL-2.0-only)
@@ -210,7 +210,7 @@ for _p in "${pkgname[@]}"; do
 done
 
 md5sums=('a5656b2aa0412f8342d133f82ccdbbdd'
-         'c15c2294476d750eb0ae455fb458feec'
+         'aec8798f2dd922bbeb3f2dedb3e44f1c'
          '86d4a35722b5410e3b29fc92dae15d4b'
          '8e6e5563e6037b9e79cc5ee59b3c14df'
          '60978a5bafd0c71b17947806fffbbb55'
