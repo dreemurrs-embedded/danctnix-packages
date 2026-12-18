@@ -2,7 +2,7 @@
 # Contributor: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
 
 pkgbase=linux-pinetab2
-pkgver=7.3.8.danctnix1
+pkgver=7.3.9.danctnix1
 pkgrel=1
 pkgdesc='PineTab2'
 _srcname=linux-pinetab2
@@ -37,9 +37,9 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   F09A933C0FE0331E558CA4E166CAB7EAA45DD781  # Danct12
 )
-b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad'
+b2sums=('bbf6ef24a9c9b334dc8d2c8cbc58c804ba03a1dd925de5d8c23e9e7cc40d48496269da3b668b8e2be6d9ea92100d55e14c5feaa5ef81b4da6ff2cf6c9630a324'
         'SKIP'
-        '8e714ed9155b79a6be50f611ed67e20534824bebf7d6891f177e759088a37768b050d17ff738367bda818db6b4f968bb77f6fe950aafcfd99e761eb0bb8c331b'
+        '2ef7da88f16f42fea0412558da5a597b45fc270d921e0d64f70e16881bee0076f38a10408100e5efe34d8ed970e2bc0175143f407728e5760ebf273d711edc59'
         'SKIP'
         '2a3cd72097fed17434f67fd7e2938d2fd6ad25141cde2ddd5b3f11e22ff643a0f0cedfd39ac36f4b2d2aa9291f761d339124550dd78fef832f385e3b7aae6959')
 
