@@ -1,7 +1,7 @@
 pkgbase = phoc
 	pkgdesc = wlroots based Wayland compositor for mobile phones
 	pkgver = 0.59.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://phosh.mobi
 	arch = x86_64
 	arch = armv7h
@@ -16,6 +16,7 @@ pkgbase = phoc
 	makedepends = vulkan-headers
 	depends = gobject-introspection
 	depends = gnome-desktop
+	depends = libdisplay-info.so
 	depends = libglvnd
 	depends = libgmobile
 	depends = libinput
@@ -29,8 +30,10 @@ pkgbase = phoc
 	depends = wayland-protocols
 	source = https://sources.phosh.mobi/releases/phoc/phoc-0.59.0.tar.xz
 	source = https://sources.phosh.mobi/releases/phoc/phoc-0.59.0.tar.xz.asc
+	source = libinput_1.33_support.patch::https://gitlab.freedesktop.org/wlroots/wlroots/-/commit/34faf7a8f48513729856b505324b9dcefc5247c9.patch
 	validpgpkeys = 0DB3932762F78E592F6522AFBB5A2C77584122D3
 	b2sums = 98cf8fb4a7b21ec739a0b078fa04b675ff1c1f8d0ca8b4d07fad02af4cfae9f1e3db8d9bae0ebc9450996ff15e31a6bd9920acf0226a2e41fa4b95f00f3e1c0e
 	b2sums = SKIP
+	b2sums = 541c8da115c611797bd36c8a19b9ff22032b51dfb9e224d4d5663719de1b617e1e5c024af4fa16986791fd606ea32dd82013f2373d9a59e47cbc9356054a0ab1
 
 pkgname = phoc

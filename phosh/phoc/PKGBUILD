@@ -1,7 +1,7 @@
 # Maintainer: Danct12 <danct12@disroot.org>
 pkgname=phoc
 pkgver=0.59.0
-pkgrel=1
+pkgrel=2
 pkgdesc="wlroots based Wayland compositor for mobile phones"
 arch=('x86_64' 'armv7h' 'aarch64')
 url="https://phosh.mobi"
@@ -9,6 +9,7 @@ license=('LGPL-2.1-or-later AND GPL-3.0-or-later AND MIT AND (GPL-3.0-or-later o
 depends=(
   'gobject-introspection'
   'gnome-desktop'
+  'libdisplay-info.so'
   'libglvnd'
   'libgmobile'
   'libinput'
@@ -30,14 +31,19 @@ makedepends=(
   'vulkan-headers'
 )
 checkdepends=('xorg-server-xvfb')
-source=(https://sources.phosh.mobi/releases/$pkgname/$pkgname-$pkgver.tar.xz{,.asc})
+source=(https://sources.phosh.mobi/releases/$pkgname/$pkgname-$pkgver.tar.xz{,.asc}
+        "libinput_1.33_support.patch::https://gitlab.freedesktop.org/wlroots/wlroots/-/commit/34faf7a8f48513729856b505324b9dcefc5247c9.patch")
 b2sums=('98cf8fb4a7b21ec739a0b078fa04b675ff1c1f8d0ca8b4d07fad02af4cfae9f1e3db8d9bae0ebc9450996ff15e31a6bd9920acf0226a2e41fa4b95f00f3e1c0e'
-        'SKIP')
+        'SKIP'
+        '541c8da115c611797bd36c8a19b9ff22032b51dfb9e224d4d5663719de1b617e1e5c024af4fa16986791fd606ea32dd82013f2373d9a59e47cbc9356054a0ab1')
 validpgpkeys=('0DB3932762F78E592F6522AFBB5A2C77584122D3')
 
 prepare() {
   cd $pkgname-$pkgver/subprojects/wlroots-0.20.x
   patch -p1 -i "../packagefiles/wlroots/0001-Revert-layer-shell-error-on-0-dimension-without-anch.patch"
+
+  # Add support for libinput 1.33
+  patch -p1 -i "$srcdir/libinput_1.33_support.patch"
 
   patch -p1 -i "../packagefiles/wlroots/text-input-v2/0001-text-input-v3-Introduce-version.patch"
   patch -p1 -i "../packagefiles/wlroots/text-input-v2/0002-text-input-Add-version-2-events.patch"
