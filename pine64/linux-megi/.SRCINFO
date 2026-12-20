@@ -1,6 +1,6 @@
 pkgbase = linux-megi
 	pkgver = 7.3.9
-	pkgrel = 1
+	pkgrel = 2
 	url = https://codeberg.org/megi/linux
 	arch = aarch64
 	license = GPL-2.0-only
@@ -21,6 +21,7 @@ pkgbase = linux-megi
 	source = config
 	source = linux.preset
 	source = Revert-arm64-dts-allwinner-sun50i-a64-pinephone-Fix-.patch
+	source = Revert-arm64-dts-rockchip-rk3399-pinephone-pro-Fix-m.patch
 	source = ZEN-Add-sysctl-and-CONFIG-to-disallow-unprivileged-C.patch
 	source = Revert-arm64-allwinner-dts-a64-enable-K101-IM2BYL02.patch
 	md5sums = a5656b2aa0412f8342d133f82ccdbbdd
@@ -28,6 +29,7 @@ pkgbase = linux-megi
 	md5sums = 7f0d1f3d97c2a7ca2a3206851b0986e5
 	md5sums = 86d4a35722b5410e3b29fc92dae15d4b
 	md5sums = 8e6e5563e6037b9e79cc5ee59b3c14df
+	md5sums = 16a51cc7d7d5ea5fe5608e0e1ff60134
 	md5sums = 60978a5bafd0c71b17947806fffbbb55
 	md5sums = 9b42c7def68f61a6e3c7a43700361730
 
