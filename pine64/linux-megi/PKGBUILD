@@ -5,8 +5,8 @@ buildarch=8
 
 pkgbase=linux-megi
 _desc="Megous Kernel"
-pkgver=7.3
-pkgrel=2
+pkgver=7.3.9
+pkgrel=1
 arch=('aarch64')
 url="https://codeberg.org/megi/linux"
 license=(GPL-2.0-only)
@@ -16,6 +16,7 @@ options=('!strip')
 # Source
 _tag="88af81e226a88ae422a9c301246e7ae64cda0b75"
 source=("linux-$_tag.tar.gz::https://codeberg.org/megi/linux/archive/${_tag}.tar.gz"
+        '0001-Upgrade-to-7.3.9.patch.xz'
         'config'
         'linux.preset'
         'Revert-arm64-dts-allwinner-sun50i-a64-pinephone-Fix-.patch'
@@ -210,7 +211,8 @@ for _p in "${pkgname[@]}"; do
 done
 
 md5sums=('a5656b2aa0412f8342d133f82ccdbbdd'
-         'aec8798f2dd922bbeb3f2dedb3e44f1c'
+         '975e76ff0fee8ecde3cc31847f64287c'
+         '7f0d1f3d97c2a7ca2a3206851b0986e5'
          '86d4a35722b5410e3b29fc92dae15d4b'
          '8e6e5563e6037b9e79cc5ee59b3c14df'
          '60978a5bafd0c71b17947806fffbbb55'

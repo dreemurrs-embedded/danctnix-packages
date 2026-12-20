@@ -1,6 +1,6 @@
 pkgbase = linux-megi
-	pkgver = 7.3
-	pkgrel = 2
+	pkgver = 7.3.9
+	pkgrel = 1
 	url = https://codeberg.org/megi/linux
 	arch = aarch64
 	license = GPL-2.0-only
@@ -17,13 +17,15 @@ pkgbase = linux-megi
 	makedepends = xz
 	options = !strip
 	source = linux-88af81e226a88ae422a9c301246e7ae64cda0b75.tar.gz::https://codeberg.org/megi/linux/archive/88af81e226a88ae422a9c301246e7ae64cda0b75.tar.gz
+	source = 0001-Upgrade-to-7.3.9.patch.xz
 	source = config
 	source = linux.preset
 	source = Revert-arm64-dts-allwinner-sun50i-a64-pinephone-Fix-.patch
 	source = ZEN-Add-sysctl-and-CONFIG-to-disallow-unprivileged-C.patch
 	source = Revert-arm64-allwinner-dts-a64-enable-K101-IM2BYL02.patch
 	md5sums = a5656b2aa0412f8342d133f82ccdbbdd
-	md5sums = aec8798f2dd922bbeb3f2dedb3e44f1c
+	md5sums = 975e76ff0fee8ecde3cc31847f64287c
+	md5sums = 7f0d1f3d97c2a7ca2a3206851b0986e5
 	md5sums = 86d4a35722b5410e3b29fc92dae15d4b
 	md5sums = 8e6e5563e6037b9e79cc5ee59b3c14df
 	md5sums = 60978a5bafd0c71b17947806fffbbb55
@@ -36,7 +38,7 @@ pkgname = linux-megi
 	depends = kmod
 	depends = mkinitcpio>=0.7
 	optdepends = crda: to set the correct wireless channels of your country
-	provides = linux=7.3
+	provides = linux=7.3.9
 	provides = KSMBD-MODULE
 	provides = NTSYNC-MODULE
 	provides = WIREGUARD-MODULE
@@ -47,6 +49,6 @@ pkgname = linux-megi
 pkgname = linux-megi-headers
 	pkgdesc = Header files and scripts for building modules for linux kernel - Megous Kernel
 	depends = pahole
-	provides = linux-headers=7.3
+	provides = linux-headers=7.3.9
 	conflicts = linux-headers
 	replaces = linux-pine64-headers
