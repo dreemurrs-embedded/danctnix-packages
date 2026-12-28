@@ -4,11 +4,11 @@
 
 pkgname=pnc
 pkgver=0.9.5
-pkgrel=1
+pkgrel=2
 pkgdesc="libphonenumber command-line wrapper continued (by the sxmo project)"
 url="https://git.sr.ht/~anjan/pnc"
 arch=('x86_64' 'armv7h' 'aarch64')
-depends=('libphonenumber.so' 'libicuuc.so' 'gcc-libs' 'glibc')
+depends=('libphonenumber.so' 'libicuuc.so' 'glibc' 'libgcc')
 license=('GPL-3.0-only')
 makedepends=('cmake' 'gawk')
 source=("$pkgname-$pkgver.tar.gz::https://git.sr.ht/~anjan/pnc/archive/$pkgver.tar.gz")
